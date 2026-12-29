@@ -1,0 +1,201 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  transition: background-color 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+
+.buttonPrimary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.buttonPrimary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.buttonSecondary {
+  background-color: var(--color-bg-muted);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.buttonSecondary:hover {
+  background-color: var(--color-surface);
+}
+
+.buttonDanger {
+  background-color: var(--color-bg-danger);
+  color: var(--color-danger);
+  border-color: transparent;
+}
+
+.buttonDanger:hover {
+  background-color: #fee2e2;
+}
+
+.buttonGhost {
+  color: var(--color-text-muted);
+}
+
+.buttonGhost:hover {
+  color: var(--color-text);
+  background-color: var(--color-bg-muted);
+}
+
+.buttonSmall {
+  padding: var(--space-1) var(--space-3);
+  font-size: 0.875rem;
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.9375rem;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  ring-color: var(--color-primary);
+}
+
+.textarea {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.9375rem;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  resize: vertical;
+  min-height: 80px;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badgeBaixa {
+  background-color: var(--color-bg-muted);
+  color: var(--color-text-muted);
+}
+
+.badgeMedia {
+  background-color: var(--color-bg-warning);
+  color: #78350f;
+}
+
+.badgeAlta {
+  background-color: var(--color-bg-danger);
+  color: #7f1d1d;
+}
+
+.badgePendente {
+  background-color: var(--color-bg-muted);
+  color: var(--color-text-muted);
+}
+
+.badgeConcluida {
+  background-color: var(--color-bg-success);
+  color: #064e3b;
+}
+
+.badgeAtrasada {
+  background-color: var(--color-bg-danger);
+  color: #7f1d1d;
+}
+
+.card {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+.section {
+  margin-bottom: var(--space-6);
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+  letter-spacing: -0.01em;
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--space-8) var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.emptyState p {
+  margin-bottom: var(--space-3);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: var(--space-3);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.9375rem;
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background-color: var(--color-bg-muted);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover td {
+  background-color: var(--color-bg-muted);
+}
+
+.badge {
+  white-space: nowrap;
+}
